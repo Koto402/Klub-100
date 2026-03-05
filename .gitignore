@@ -1,0 +1,15 @@
+
+ffmpeg/*
+*.exe
+*.bat
+*.json
+*.jpg
+*.mp3
+*.mp4
+*.m4a
+*.wav
+
+
+*reapeaks*
+*.rpp
+*.rpp-bak
